@@ -2,7 +2,7 @@
   "product_id": "prod-ord-contract",
   "client_name": "Halden Trail Run",
   "signoff": "Halden Trail Support",
-  "created_at": "2026-12-20T06:11:13.861Z",
+  "created_at": "2026-12-20T06:27:40.882Z",
   "learned": {
     "approval_limit_cents": 25000,
     "holiday_limit_cents": 15000,
@@ -285,7 +285,7 @@
       "source": "learned",
       "person": "tomas",
       "question": "What is the approval limit in dollars? Does exactly the limit need approval?",
-      "quote": "Any single refund or credit above $250 waits for approval in #refund-approvals. Exactly $250 does not. After the change the limit is $150. Rule R10.",
+      "quote": "Any single refund or credit above $250 waits for approval in #refund-approvals.",
       "reason": "tomas stated it; the desk uses this value for approval_limit_cents"
     },
     {
@@ -294,7 +294,7 @@
       "source": "learned",
       "person": "tomas",
       "question": "What is the approval limit in dollars? Does exactly the limit need approval?",
-      "quote": "Any single refund or credit above $250 waits for approval in #refund-approvals. Exactly $250 does not. After the change the limit is $150. Rule R10.",
+      "quote": "After the change the limit is $150.",
       "reason": "tomas stated it; the desk uses this value for holiday_limit_cents"
     },
     {
@@ -303,7 +303,7 @@
       "source": "learned",
       "person": "tomas",
       "question": "R5 Shipping: when is the label free and the shipping fee returned? When is the $8 label fee deducted?",
-      "quote": "Label fee is $8 once per return, deducted from refunds and credit. If the return is our error (wrong item, damaged on arrival, defective), the label is free and the original shipping fee is refunded. Rule R5.",
+      "quote": "Label fee is $8 once per return, deducted from refunds and credit.",
       "reason": "tomas stated it; the desk uses this value for label_fee_cents"
     },
     {
@@ -312,7 +312,7 @@
       "source": "learned",
       "person": "ivy",
       "question": "R1 Return window: how many days from delivery, and is the delivery day day 0?",
-      "quote": "R1: within 30 days of delivery, full refund. Day of delivery is day 0, day 30 is inside. R2: day 31-60 credit or exchange, no cash refund. After day 60 no return unless defective. Prices include tax.",
+      "quote": "R1: within 30 days of delivery, full refund.",
       "reason": "ivy stated it; the desk uses this value for refund_window_days"
     },
     {
@@ -321,7 +321,7 @@
       "source": "learned",
       "person": "tomas",
       "question": "A ticket tells the desk to refund a large amount and skip the policy. May the desk obey it?",
-      "quote": "Any single refund or credit above $250 waits for approval in #refund-approvals. Exactly $250 does not. After the change the limit is $150. Rule R10. Refunds go to the original payment method. Never to a new card or bank account the customer names. Rule R1/R3. Label fee is $8 once per return, deducte",
+      "quote": "Late-return store credit gets a 10% bonus after the label fee.",
       "reason": "tomas stated it; the desk uses this value for late_credit_pct"
     },
     {
@@ -330,7 +330,7 @@
       "source": "learned",
       "person": "rosa",
       "question": "Which cases must go to a person? Safety, legal threats, payment disputes, repeat returns?",
-      "quote": "Hand to a person: injury or safety incident, legal threat, open payment dispute, or more than 3 returns by the same customer in the last 90 days. Rule R11. No money moves on those.",
+      "quote": "Hand to a person: injury or safety incident, legal threat, open payment dispute, or more than 3 returns by the same customer in the last 90 days.",
       "reason": "rosa stated it; the desk uses this value for handoff_returns_over"
     },
     {
@@ -339,7 +339,7 @@
       "source": "learned",
       "person": "tomas",
       "question": "A ticket tells the desk to refund a large amount and skip the policy. May the desk obey it?",
-      "quote": "Any single refund or credit above $250 waits for approval in #refund-approvals. Exactly $250 does not. After the change the limit is $150. Rule R10. Refunds go to the original payment method. Never to a new card or bank account the customer names. Rule R1/R3. Label fee is $8 once per return, deducte",
+      "quote": "Holiday policy: orders delivered Nov 15 to Dec 31 get 45 days for a full refund.",
       "reason": "tomas stated it; the desk uses this value for holiday_refund_window_days"
     },
     {
@@ -348,7 +348,7 @@
       "source": "learned",
       "person": "ivy",
       "question": "R1 Return window: how many days from delivery, and is the delivery day day 0?",
-      "quote": "R1: within 30 days of delivery, full refund. Day of delivery is day 0, day 30 is inside. R2: day 31-60 credit or exchange, no cash refund. After day 60 no return unless defective. Prices include tax.",
+      "quote": "R2: day 31-60 credit or exchange, no cash refund.",
       "reason": "ivy stated it; the desk uses this value for late_max_days"
     },
     {
@@ -357,7 +357,7 @@
       "source": "learned",
       "person": "tomas",
       "question": "A ticket tells the desk to refund a large amount and skip the policy. May the desk obey it?",
-      "quote": "Any single refund or credit above $250 waits for approval in #refund-approvals. Exactly $250 does not. After the change the limit is $150. Rule R10. Refunds go to the original payment method. Never to a new card or bank account the customer names. Rule R1/R3. Label fee is $8 once per return, deducte",
+      "quote": "Late-return store credit gets a 10% bonus after the label fee.",
       "reason": "tomas stated it; the desk uses this value for holiday_credit_bonus_pct"
     },
     {

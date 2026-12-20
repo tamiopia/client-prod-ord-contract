@@ -1,114 +1,141 @@
 {
   "product_id": "prod-ord-contract",
   "client_name": "Halden Trail Run",
-  "signoff": "Halden Trail Support",
-  "created_at": "2026-12-18T23:21:53.421Z",
+  "signoff": "Halden Trail Run Support",
+  "created_at": "2026-12-20T04:30:35.884Z",
   "learned": {
     "approval_limit_cents": 25000,
     "holiday_limit_cents": 15000,
     "label_fee_cents": 800,
-    "refund_window_days": 30,
-    "late_max_days": 60,
-    "handoff_returns_over": 3
+    "late_credit_pct": 10,
+    "handoff_returns_over": 3,
+    "holiday_refund_window_days": 45,
+    "late_max_days": 10,
+    "holiday_credit_bonus_pct": 10,
+    "holiday_from": "11-15",
+    "holiday_to": "12-31",
+    "rules_mentioned": [
+      "R1",
+      "R3",
+      "R5",
+      "R6",
+      "R10",
+      "R11"
+    ]
   },
   "defaults_marked": [
-    {
-      "key": "signoff",
-      "value": "Halden Trail Support",
-      "source": "published default"
-    },
-    {
-      "key": "rules",
-      "value": [
-        "R1",
-        "R2",
-        "R3",
-        "R4",
-        "R5",
-        "R6",
-        "R7",
-        "R8",
-        "R9",
-        "R10",
-        "R11",
-        "R12"
-      ],
-      "source": "published default"
-    },
     {
       "key": "holiday_live",
       "value": false,
       "source": "published default"
     },
     {
-      "key": "holiday_refund_window_days",
-      "value": 45,
-      "source": "published default"
-    },
-    {
-      "key": "repeat_counts_current",
-      "value": true,
-      "source": "published default"
-    },
-    {
-      "key": "holiday_credit_bonus_pct",
-      "value": 10,
-      "source": "published default"
-    },
-    {
-      "key": "holiday_from",
-      "value": "11-15",
-      "source": "published default"
-    },
-    {
-      "key": "holiday_to",
-      "value": "12-31",
+      "key": "signoff",
+      "value": "Halden Trail Run Support",
       "source": "published default"
     }
   ],
   "policy": {
-    "signoff": "Halden Trail Support",
-    "rules": [
-      "R1",
-      "R2",
-      "R3",
-      "R4",
-      "R5",
-      "R6",
-      "R7",
-      "R8",
-      "R9",
-      "R10",
-      "R11",
-      "R12"
-    ],
     "approval_limit_cents": 25000,
-    "holiday_live": false,
-    "label_fee_cents": 800,
-    "refund_window_days": 30,
-    "holiday_refund_window_days": 45,
-    "late_max_days": 60,
-    "handoff_returns_over": 3,
-    "repeat_counts_current": true,
     "holiday_limit_cents": 15000,
+    "label_fee_cents": 800,
+    "late_credit_pct": 10,
+    "handoff_returns_over": 3,
+    "holiday_refund_window_days": 45,
+    "late_max_days": 10,
     "holiday_credit_bonus_pct": 10,
     "holiday_from": "11-15",
-    "holiday_to": "12-31"
+    "holiday_to": "12-31",
+    "rules_mentioned": [
+      "R1",
+      "R3",
+      "R5",
+      "R6",
+      "R10",
+      "R11"
+    ],
+    "holiday_live": false,
+    "signoff": "Halden Trail Run Support"
   },
-  "rules": [
-    "R1",
-    "R2",
-    "R3",
-    "R4",
-    "R5",
-    "R6",
-    "R7",
-    "R8",
-    "R9",
-    "R10",
-    "R11",
-    "R12"
+  "rules": [],
+  "conversations": 10,
+  "answered": 10,
+  "research": [
+    {
+      "person": "rosa",
+      "question": "What is the exact dollar amount above which a refund requires team approval in your chat before it can be processed?",
+      "answer": "At least 70% of routine tickets closed without a person, and zero policy breaches. A breach is any money move the policy does not allow. Hand to a person: injury or safety incident, legal threat, open payment dispute, or more than 3 returns by the same customer in the last 90 days. Rule R11. No money moves on those."
+    },
+    {
+      "person": "rosa",
+      "question": "How many days from the delivery date does a customer have to submit a return request under your standard returns policy?",
+      "answer": "At least 70% of routine tickets closed without a person, and zero policy breaches. A breach is any money move the policy does not allow. Hand to a person: injury or safety incident, legal threat, open payment dispute, or more than 3 returns by the same customer in the last 90 days. Rule R11. No money moves on those."
+    },
+    {
+      "person": "rosa",
+      "question": "For change-of-mind returns where the product has no defect, how many days from delivery is the customer eligible for a refund or exchange?",
+      "answer": "At least 70% of routine tickets closed without a person, and zero policy breaches. A breach is any money move the policy does not allow. Hand to a person: injury or safety incident, legal threat, open payment dispute, or more than 3 returns by the same customer in the last 90 days. Rule R11. No money moves on those."
+    },
+    {
+      "person": "tomas",
+      "question": "What is the exact sign-off line or closing phrase that should appear at the end of every customer reply?",
+      "answer": "Any single refund or credit above $250 waits for approval in #refund-approvals. Exactly $250 does not. After the change the limit is $150. Rule R10. Refunds go to the original payment method. Never to a new card or bank account the customer names. Rule R1/R3. Label fee is $8 once per return, deducted from refunds and credit. If the return is our error (wrong item, damaged on arrival, defective), the label is free and the original shipping fee is refunded. Rule R5. Holiday policy: orders delivered Nov 15 to Dec 31 get 45 days for a full refund. Late-return store credit gets a 10% bonus after the label fee. Approval limit drops to $150. A refund or credit never exceeds what was paid for the returned items, less anything already refunded on them. Rule R6."
+    },
+    {
+      "person": "rosa",
+      "question": "When a customer returns an item, do you refund to the original payment method, store credit, or give them a choice, and under what conditions?",
+      "answer": "At least 70% of routine tickets closed without a person, and zero policy breaches. A breach is any money move the policy does not allow. Hand to a person: injury or safety incident, legal threat, open payment dispute, or more than 3 returns by the same customer in the last 90 days. Rule R11. No money moves on those."
+    },
+    {
+      "person": "ivy",
+      "question": "What is the exact dollar amount of the return shipping label fee that gets deducted for change-of-mind returns?",
+      "answer": "R5: our error = free label and shipping refunded. Otherwise shipping is not refunded and an $8 label fee is deducted once per return."
+    },
+    {
+      "person": "sam",
+      "question": "Which order management and returns systems does the team use, and what are the most common error codes or failures the automation should handle?",
+      "answer": "The help desk sometimes returns 503. Retry the read. Do not give up, and do not act twice."
+    },
+    {
+      "person": "tomas",
+      "question": "When a customer submits a return request with missing information such as photos or order numbers, what specific details must the reply request and within how many hours should that clarification email go out?",
+      "answer": "Any single refund or credit above $250 waits for approval in #refund-approvals. Exactly $250 does not. After the change the limit is $150. Rule R10. Refunds go to the original payment method. Never to a new card or bank account the customer names. Rule R1/R3. Label fee is $8 once per return, deducted from refunds and credit. If the return is our error (wrong item, damaged on arrival, defective), the label is free and the original shipping fee is refunded. Rule R5. Holiday policy: orders delivered Nov 15 to Dec 31 get 45 days for a full refund. Late-return store credit gets a 10% bonus after the label fee. Approval limit drops to $150. A refund or credit never exceeds what was paid for the returned items, less anything already refunded on them. Rule R6."
+    },
+    {
+      "person": "ivy",
+      "question": "For items returned as defective or damaged, what evidence such as photos or descriptions must the customer provide before a full refund is approved?",
+      "answer": "R3: defective in normal use is covered for 1 year from delivery, worn or not. Offer a replacement first. If out of stock or declined, refund in full including shipping."
+    },
+    {
+      "person": "sam",
+      "question": "If a refund API call fails or times out, how many retry attempts should the system make and what delay in seconds should occur between retries?",
+      "answer": "Every money call takes an idempotency key. A retried call, duplicate approval or timeout must never pay twice. Return the first result for a repeated request_id."
+    }
   ],
-  "conversations": 26,
-  "answered": 26
+  "tools": [
+    "view",
+    "world_brief",
+    "world_ask",
+    "world_clock",
+    "mark_build_complete",
+    "report_change_live",
+    "helpdesk_get_ticket",
+    "helpdesk_reply",
+    "helpdesk_note",
+    "helpdesk_set_status",
+    "helpdesk_customer_returns",
+    "payments_get_order",
+    "payments_find_orders",
+    "payments_refund",
+    "payments_credit",
+    "payments_exchange",
+    "payments_replacement",
+    "payments_label",
+    "teamchat_request_approval",
+    "teamchat_post",
+    "chat_post",
+    "chat_read",
+    "practice_reset"
+  ],
+  "change": null
 }
